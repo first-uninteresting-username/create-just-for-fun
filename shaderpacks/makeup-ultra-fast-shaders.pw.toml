@@ -1,13 +1,13 @@
 name = "MakeUp - Ultra Fast"
-filename = "MakeUp-UltraFast-9.5d.zip"
+filename = "MakeUp-UltraFast-9.6c.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/izsIPI7a/versions/4hOlA9Ej/MakeUp-UltraFast-9.5d.zip"
+url = "https://cdn.modrinth.com/data/izsIPI7a/versions/ymrhTBZ7/MakeUp-UltraFast-9.6c.zip"
 hash-format = "sha512"
-hash = "729fe96ae6cbb8ee49204c9e780a42aa5cd6365d18d19eda7eafaf2f4e7dffcf4c514e3a466722f72d1e10ed65a1c6e38ca55deeb81e342b9245ae98eab85fc9"
+hash = "a494d1c205aea1408fec0f9e0d29af36074bc675e12d7410f8063d1e711de0dc6e23bd2239fc488ad9d5ce42fc9b60bf2edde81a4c0ddcb078df6768339a51ba"
 
 [update]
 [update.modrinth]
 mod-id = "izsIPI7a"
-version = "4hOlA9Ej"
+version = "ymrhTBZ7"

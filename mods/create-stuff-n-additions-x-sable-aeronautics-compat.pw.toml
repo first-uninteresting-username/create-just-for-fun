@@ -1,13 +1,13 @@
 name = "Create Stuff 'N Additions x Sable & Aeronautics Compat"
-filename = "SableStuffAdditionsCompat v1.0.3-1.21.1.jar"
+filename = "sable_sa_compat-1.0.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/gsAqDfOu/versions/oOYLBz7M/SableStuffAdditionsCompat%20v1.0.3-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/gsAqDfOu/versions/Oxio4Jc3/sable_sa_compat-1.0.5.jar"
 hash-format = "sha512"
-hash = "f3ab35c1dc840bb42f05ba7d4170169e8db141f67e6e5a5e0b33b0e692c5b86c96ba0593443436bd254598596a27c1643fad39e476329bcc676e768a9ca9ce18"
+hash = "53f02bca14979afbc62df8f334451f5fd05c127b1f3c03213b09dc236ebd2d8e2c9c031780f4a3009f5d6d05a17d894ab2a119c606bde7932d4580135f30fa0d"
 
 [update]
 [update.modrinth]
 mod-id = "gsAqDfOu"
-version = "oOYLBz7M"
+version = "Oxio4Jc3"
