@@ -1,13 +1,13 @@
 name = "Create Aeronautics: Toolgun"
-filename = "create_aeronautics_toolgun-0.3.6.jar"
+filename = "create_aeronautics_toolgun-0.4.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5fUBLqeW/versions/pcD0Yutw/create_aeronautics_toolgun-0.3.6.jar"
+url = "https://cdn.modrinth.com/data/5fUBLqeW/versions/UVJ8nuiR/create_aeronautics_toolgun-0.4.0.jar"
 hash-format = "sha512"
-hash = "d239d0438eabf369f4f2a8d07a05f15dca5d8d89fd24fd4f369d2173c92ca7b61a6b6d48a6172896b5f9e43ed15f4b742575390a76983de2de6d4c4639e76e79"
+hash = "451d29e2750321873490e9ae20eeed90b40c71a706736bf6a1160e18fb60305703ae65da4bed42bf7b5aec398a6898d5cd2b3dec5063966b48cb075d95b36ea6"
 
 [update]
 [update.modrinth]
 mod-id = "5fUBLqeW"
-version = "pcD0Yutw"
+version = "UVJ8nuiR"
